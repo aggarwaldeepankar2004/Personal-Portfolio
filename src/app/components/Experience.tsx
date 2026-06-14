@@ -1,22 +1,26 @@
 import { motion } from "motion/react";
-import { Briefcase, Calendar, MapPin } from "lucide-react";
+import { Briefcase, Calendar, Code, MapPin } from "lucide-react";
 
 export function Experience() {
   const experiences = [
     {
       company: "BluEnt",
-      role: "Graduate Engineer Trainee",
-      duration: "July 2025 - Present",
+      role: "Trainee",
+      duration: "July 2025 - May 2026",
       location: "New Delhi, India",
       description:
-        "Working as a Graduate Engineer Trainee on full-stack and AI-integrated web applications. Contributed to video communication modules, AI chatbot development, and internal systems while collaborating with cross-functional teams.",
+        "Worked as an IT Intern at BluEnt e-Solutions, contributing to multiple enterprise-grade products including Ticketing Systems, HRMS platforms, and desktop applications. Collaborated across frontend, backend, database, and security layers to deliver scalable features, optimize performance, strengthen access control mechanisms, and support production-ready software in an agile environment.",
       achievements: [
-        "Resolved WebRTC MediaStream Recording issues by integrating metadata-fix solutions, enabling seekable and cross-browser-compatible .webm playback.",
-        "Designed and implemented an AI-powered chatbot using Gemini API and a custom knowledge base to handle domain-specific customer queries.",
-        "Led end-to-end development of a Ticketing System including UI development, REST API integration, database updates, and validation logic.",
-        "Implemented secure authentication and authorization using JWT, multi-factor authentication (MFA), and role-based access control (RBAC).",
-        "Worked with SQL Server for query debugging, data updates, and backend validation.",
-        "Actively tracked tasks using JIRA, maintained timesheets, and incorporated review feedback to improve delivery quality.",
+        "Delivered end-to-end features across multiple enterprise applications using React, Angular, Node.js, Express, and SQL Server, contributing to production-ready releases.",
+        "Led the development of a cross-functional Ticketing System, implementing secure authentication, role-aware workflows, REST APIs, database design, and attachment management.",
+        "Improved the performance and user experience of the Pulse HRMS platform, achieving approximately 50% faster load times through UI modernization and optimization efforts.",
+        "Designed and strengthened Role-Based Access Control (RBAC) mechanisms for 7+ user roles, ensuring secure and fine-grained access to application modules and resources.",
+        "Implemented secure authentication and authorization workflows using JWT-based token validation and Multi-Factor Authentication (MFA).",
+        "Built and enhanced several HRMS modules, including resource planning, activity management, reporting dashboards, billing categories, and module favorites functionality.",
+        "Worked extensively with Microsoft SQL Server, stored procedures, query debugging, and data operations to support complex business workflows.",
+        "Integrated AWS S3 pre-signed URLs for secure file upload and download functionality, improving scalability and access control.",
+        "Contributed to a WebRTC-based video recording solution by resolving metadata issues in recorded files, enabling reliable cross-browser playback.",
+        "Participated actively in Agile Scrum ceremonies, JIRA-based task management, code reviews, and collaborative development practices to maintain code quality and delivery timelines.",
       ],
     },
   ];
@@ -33,7 +37,7 @@ export function Experience() {
         >
           <h2 className="text-4xl md:text-5xl mb-6 text-white">Experience</h2>
           <p className="text-lg text-gray-300">
-            My journey through various internships and professional experiences.
+            My journey through internship and professional experience.
           </p>
         </motion.div>
 

@@ -1,16 +1,26 @@
 import { motion } from 'motion/react';
 
 export function Skills() {
-  const skillCategories = [
+const skillCategories = [
+  {
+    title: 'Programming Languages',
+    skills: [
+      'C',
+      'C++',
+      'JavaScript',
+      'Java',
+      'Python',
+      'SQL',
+    ],
+  },
   {
     title: 'Frontend',
     skills: [
-      'Angular',
       'React',
-      'JavaScript',
+      'Angular',
       'HTML',
       'CSS',
-      'Bootstrap'
+      'Bootstrap',
     ],
   },
   {
@@ -18,20 +28,47 @@ export function Skills() {
     skills: [
       'Node.js',
       'Express.js',
-      'SQL',
       'REST APIs',
       'JWT Authentication',
-      'Role-Based Access Control (RBAC)'
+      'Role-Based Access Control (RBAC)',
     ],
   },
   {
-    title: 'Tools & Platforms',
+    title: 'Databases',
+    skills: [
+      'MySQL',
+      'MongoDB',
+      'SQL Server',
+      'Sequelize',
+    ],
+  },
+  {
+    title: 'Tools & Cloud',
     skills: [
       'Git',
-      'SQL Server',
-      'Swagger / OpenAPI',
+      'GitHub',
       'Postman',
+      'Swagger / OpenAPI',
       'JIRA',
+      'Vercel',
+      'Render',
+      'Aiven',
+      'AWS S3',
+    ],
+  },
+  {
+    title: 'Concepts & Fundamentals',
+    skills: [
+      'Data Structures & Algorithms',
+      'Object-Oriented Programming (OOP)',
+      'DBMS',
+      'Operating Systems',
+      'Computer Networks',
+      'Role-Based Access Control (RBAC)',
+      'JWT Authentication',
+      'MFA',
+      'WebRTC',
+      'Cloud Deployment',
     ],
   },
 ];

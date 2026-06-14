@@ -2,9 +2,32 @@ import { motion } from "motion/react";
 import { ExternalLink, Github } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import saplingImage from "./figma/sapling.png";
+import ticket_system from "./figma/ticketing_system.png";
 
 export function Projects() {
   const projects = [
+    {
+      title: "Ticket Management System – Role-Based Issue Tracking Platform",
+      description:
+        "Built a fullstack ticket management platform enabling role-based access for Admin, Manager, Agent, and Employee users. Implemented JWT authentication, ticket lifecycle management, dashboard analytics, and cloud database integration with MySQL and Sequelize. Deployed the application using Vercel, Render, and Aiven for scalable and reliable access.",
+      image: `${ticket_system}`,
+      tags: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "Sequelize",
+        "JWT Authentication",
+        "REST API",
+        "RBAC",
+        "Cloud Deployment",
+        "Aiven",
+        "Render",
+        "Vercel",
+      ],
+      liveUrl: "https://ticketing-system-kappa-ten.vercel.app",
+      githubUrl: "https://github.com/aggarwaldeepankar2004/Ticketing-System",
+    },
     {
       title: "ChatRAG – Fullstack AI Chatbot",
       description:
@@ -20,37 +43,38 @@ export function Projects() {
         "REST API",
         "RAG",
       ],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com",
+      liveUrl: "",
+      githubUrl: "https://github.com/aggarwaldeepankar2004/fullstack-ai_chatbot",
     },
     {
       title: "KHABAR – News Aggregator Web Application",
       description:
-        "Built a responsive news aggregator using News API to display top headlines with category-based filtering and search functionality. Implemented routing and efficient state management using React Hooks.",
+        "Developed a news aggregation platform with category-based filtering, search functionality, and dynamic content retrieval through News APIs.",
       image:
         "https://appsamurai.com/wp-content/uploads/2018/03/shutterstock_1508530010-1.jpg",
       tags: ["React.js", "JavaScript", "Bootstrap", "News API"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com/aggarwaldeepankar2004/KHABAR-NewsAggregator",
+      liveUrl: "https://khabar-pi.vercel.app/",
+      githubUrl:
+        "https://github.com/aggarwaldeepankar2004/KHABAR-NewsAggregator",
     },
     {
       title: "Voice-Controlled Clipboard Chrome Extension",
       description:
-        "Developed a Chrome extension enabling voice-based copy, cut, and paste operations using speech recognition. Improved accessibility by handling microphone permissions and browser APIs effectively.",
+        "Developed a Chrome extension enabling voice-based copy, cut, and paste operations using speech recognition. Improved accessibility and productivity using browser speech recognition capabilities.",
       image:
         "https://www.stevenvanbelleghem.com/content/uploads/2023/11/19IcqVZ48A0tQba1-F_yIpg-820x540.jpeg",
       tags: ["JavaScript", "React (Vite)", "Web Speech API", "Clipboard API"],
-      liveUrl: "https://example.com",
-      githubUrl: "https://github.com/aggarwaldeepankar2004/Voice-Clipboard-Extension-React",
+      liveUrl: "",
+      githubUrl:
+        "https://github.com/aggarwaldeepankar2004/Voice-Clipboard-Extension-React",
     },
     {
       title: "E-commerce Website",
       description:
         "A plant-focused service website offering plant maintenance, home setup services, and an integrated add-to-cart system with payment gateway.",
-      image:
-      `${saplingImage}`,
-      tags: ["HTML", "CSS", "JavaScript", "Payment Gateway"],
-      liveUrl: "https://example.com",
+      image: `${saplingImage}`,
+      tags: ["HTML", "CSS", "JavaScript"],
+      liveUrl: "https://sapling-site-mu.vercel.app/#footer-logo",
       githubUrl: "https://github.com/aggarwaldeepankar2004/SaplingSite",
     },
   ];

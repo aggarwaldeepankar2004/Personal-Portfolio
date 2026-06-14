@@ -58,15 +58,15 @@ export function Hero() {
             </h1>
 
             <p className="text-xl md:text-2xl text-gray-300 mb-8">
-              Full Stack Developer | Graduate Engineer Trainee
+              Software Engineer | Full Stack Developer
             </p>
 
             <p className="text-lg text-gray-400 mb-12 max-w-2xl mx-auto">
-              I build full-stack web applications with a
-              focus on clean architecture, reliable data flow, and real-world
-              problem solving. Experienced in React, Node.js, SQL and
-              integrating AI solutions into production-ready
-              applications.
+              I build scalable and user-centric applications with a strong
+              emphasis on clean architecture, reliable systems, and solving
+              real-world problems. I enjoy transforming ideas into practical
+              solutions and delivering software that is both maintainable and
+              impactful.
             </p>
           </motion.div>
 

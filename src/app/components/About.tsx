@@ -40,18 +40,12 @@ export function About() {
         >
           <h2 className="text-4xl md:text-5xl mb-6 text-white">About Me</h2>
           <p className="text-lg text-gray-300">
-            I am an Information Technology undergraduate with a deep interest in
-            software development. What drives me is the challenge of turning
-            abstract ideas into practical, user-friendly solutions — whether
-            through code, collaboration, or structured problem-solving. Over
-            time, I’ve developed an understanding of how technology can be
-            applied to create real value. I enjoy not just building functional
-            interfaces and features, but also thinking about how they fit into
-            the broader user journey and product vision. This blend of technical
-            and product-focused thinking is something I continuously work to
-            sharpen. Alongside academic learning, I’ve pursued hands-on
-            experience through independent development work and collaborative
-            tech initiatives.
+            I am an Information Technology graduate passionate about building
+            impactful software and solving real-world problems. I enjoy
+            transforming ideas into scalable and user-friendly solutions while
+            continuously learning and improving as a developer. My focus lies in
+            writing clean, maintainable code and creating applications that
+            deliver meaningful value to users.
           </p>
         </motion.div>
 
