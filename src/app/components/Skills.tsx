@@ -1,7 +1,23 @@
 import { motion } from 'motion/react';
+import { getRole, roleSkillOrder } from '../role';
 
 export function Skills() {
-const skillCategories = [
+const role = getRole();
+const allCategories = [
+  {
+    title: 'AI & LLM',
+    skills: [
+      'Gemini API',
+      'Groq',
+      'Amazon Bedrock',
+      'RAG',
+      'Semantic Caching',
+      'MongoDB Atlas Vector Search',
+      'Model Routing',
+      'LLM Evaluation',
+      'Prompt Engineering',
+    ],
+  },
   {
     title: 'Programming Languages',
     skills: [
@@ -72,6 +88,11 @@ const skillCategories = [
     ],
   },
 ];
+
+const order = roleSkillOrder[role];
+const skillCategories = [...allCategories].sort(
+  (a, b) => order.indexOf(a.title) - order.indexOf(b.title)
+);
 
   return (
     <section id="skills" className="py-24 bg-gray-900">

@@ -40,12 +40,13 @@ export function About() {
         >
           <h2 className="text-4xl md:text-5xl mb-6 text-white">About Me</h2>
           <p className="text-lg text-gray-300">
-            I am an Information Technology graduate passionate about building
-            impactful software and solving real-world problems. I enjoy
-            transforming ideas into scalable and user-friendly solutions while
-            continuously learning and improving as a developer. My focus lies in
-            writing clean, maintainable code and creating applications that
-            deliver meaningful value to users.
+            I am an AI Full Stack Developer and Information Technology
+            graduate. At BluEnt I shipped enterprise HRMS and ticketing
+            platforms and worked on an Amazon Bedrock chatbot; since then I
+            have built TokenSentry, live LLM cost-optimisation middleware
+            with semantic caching, model routing and a 120-question
+            evaluation. I focus on clean, maintainable code and AI features
+            measured with real numbers, not demo claims.
           </p>
         </motion.div>
 

@@ -3,10 +3,24 @@ import { ExternalLink, Github } from "lucide-react";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 import saplingImage from "./figma/sapling.png";
 import ticket_system from "./figma/ticketing_system.png";
+import { getRole, roleProjectOrder } from "../role";
 
 export function Projects() {
-  const projects = [
+  const role = getRole();
+  const allProjects = [
     {
+      id: "tokensentry",
+      title: "TokenSentry – LLM Cost-Optimisation Middleware",
+      description:
+        "Middleware that sits between an app and LLM providers: rule-based prompt compression, semantic caching via MongoDB Atlas Vector Search (Gemini embeddings, cosine >= 0.92) and Gemini/Groq model routing, with a cost/latency dashboard. Measured on a 120-question evaluation: 8.2% lower estimated list-price cost overall, 67.9% lower on simple questions via routing and 38.6% lower on repeats via caching. Live demo is rate-limited with owner-only logs.",
+      image:
+        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+      tags: ["Node.js","Express.js","Gemini API","Groq","MongoDB Atlas Vector Search","Semantic Cache","Model Routing","LLM Evaluation","Render"],
+      liveUrl: "https://tokensentry-yhh7.onrender.com",
+      githubUrl: "https://github.com/aggarwaldeepankar2004/tokensentry",
+    },
+    {
+      id: "ticketing",
       title: "Ticket Management System – Role-Based Issue Tracking Platform",
       description:
         "Built a fullstack ticket management platform enabling role-based access for Admin, Manager, Agent, and Employee users. Implemented JWT authentication, ticket lifecycle management, dashboard analytics, and cloud database integration with MySQL and Sequelize. Deployed the application using Vercel, Render, and Aiven for scalable and reliable access.",
@@ -29,6 +43,7 @@ export function Projects() {
       githubUrl: "https://github.com/aggarwaldeepankar2004/Ticketing-System",
     },
     {
+      id: "chatrag",
       title: "ChatRAG – Fullstack AI Chatbot",
       description:
         "Developed a fullstack AI chatbot that generates contextual answers with verified source links, ensuring transparency and reliability. Implemented persistent chat history and structured prompt–response mapping.",
@@ -47,6 +62,7 @@ export function Projects() {
       githubUrl: "https://github.com/aggarwaldeepankar2004/fullstack-ai_chatbot",
     },
     {
+      id: "khabar",
       title: "KHABAR – News Aggregator Web Application",
       description:
         "Developed a news aggregation platform with category-based filtering, search functionality, and dynamic content retrieval through News APIs.",
@@ -58,6 +74,7 @@ export function Projects() {
         "https://github.com/aggarwaldeepankar2004/KHABAR-NewsAggregator",
     },
     {
+      id: "voice",
       title: "Voice-Controlled Clipboard Chrome Extension",
       description:
         "Developed a Chrome extension enabling voice-based copy, cut, and paste operations using speech recognition. Improved accessibility and productivity using browser speech recognition capabilities.",
@@ -69,6 +86,7 @@ export function Projects() {
         "https://github.com/aggarwaldeepankar2004/Voice-Clipboard-Extension-React",
     },
     {
+      id: "ecommerce",
       title: "E-commerce Website",
       description:
         "A plant-focused service website offering plant maintenance, home setup services, and an integrated add-to-cart system with payment gateway.",
@@ -78,6 +96,10 @@ export function Projects() {
       githubUrl: "https://github.com/aggarwaldeepankar2004/SaplingSite",
     },
   ];
+  const order = roleProjectOrder[role];
+  const projects = [...allProjects].sort(
+    (a, b) => order.indexOf(a.id) - order.indexOf(b.id)
+  );
 
   return (
     <section id="projects" className="py-24 bg-gray-950">
@@ -133,6 +155,7 @@ export function Projects() {
                 </div>
 
                 <div className="flex gap-4">
+                  {project.liveUrl && (
                   <a
                     href={project.liveUrl}
                     target="_blank"
@@ -142,6 +165,7 @@ export function Projects() {
                     <ExternalLink size={18} />
                     Live Demo
                   </a>
+                  )}
                   <a
                     href={project.githubUrl}
                     target="_blank"

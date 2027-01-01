@@ -1,7 +1,9 @@
 import { motion } from "motion/react";
-import { Github, Linkedin, Mail, ArrowDown } from "lucide-react";
+import { Github, Linkedin, Mail, ArrowDown, FileText } from "lucide-react";
+import { getRole, roleHeadline, roleIntro } from "../role";
 
 export function Hero() {
+  const role = getRole();
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -58,15 +60,11 @@ export function Hero() {
             </h1>
 
             <p className="text-xl md:text-2xl text-gray-300 mb-8">
-              Software Engineer | Full Stack Developer
+              {roleHeadline[role]}
             </p>
 
             <p className="text-lg text-gray-400 mb-12 max-w-2xl mx-auto">
-              I build scalable and user-centric applications with a strong
-              emphasis on clean architecture, reliable systems, and solving
-              real-world problems. I enjoy transforming ideas into practical
-              solutions and delivering software that is both maintainable and
-              impactful.
+{roleIntro[role]}
             </p>
           </motion.div>
 
@@ -105,6 +103,14 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
+            <a
+              href="/Deepankar-Aggarwal-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-gray-800/50 backdrop-blur-sm text-white px-8 py-4 rounded-full border border-gray-700/50 hover:border-purple-500/50 transition-all hover:scale-105 transform mr-4"
+            >
+              <FileText size={18} /> Resume
+            </a>
             <button
               onClick={() => scrollToSection("projects")}
               className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-4 rounded-full hover:shadow-lg hover:shadow-purple-500/50 transition-all hover:scale-105 transform"

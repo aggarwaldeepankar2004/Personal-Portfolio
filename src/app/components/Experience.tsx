@@ -11,6 +11,7 @@ export function Experience() {
       description:
         "Worked as an IT Intern at BluEnt e-Solutions, contributing to multiple enterprise-grade products including Ticketing Systems, HRMS platforms, and desktop applications. Collaborated across frontend, backend, database, and security layers to deliver scalable features, optimize performance, strengthen access control mechanisms, and support production-ready software in an agile environment.",
       achievements: [
+        "Worked on an enterprise chatbot built on Amazon Bedrock, using its vector-database retrieval for grounded answers; evaluated LangChain-based approaches and chose Bedrock as the better fit for the use case.",
         "Delivered end-to-end features across multiple enterprise applications using React, Angular, Node.js, Express, and SQL Server, contributing to production-ready releases.",
         "Led the development of a cross-functional Ticketing System, implementing secure authentication, role-aware workflows, REST APIs, database design, and attachment management.",
         "Improved the performance and user experience of the Pulse HRMS platform, achieving approximately 50% faster load times through UI modernization and optimization efforts.",
