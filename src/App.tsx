@@ -7,6 +7,7 @@ import { Contact } from './app/components/Contact';
 import { Footer } from './app/components/Footer';
 import { Experience } from './app/components/Experience';
 import { Achievements } from './app/components/Achievements';
+import { Education } from './app/components/Education';
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
       <Experience />
       <Projects />
       <Skills />
+      <Education />
       <Achievements />
       <Contact />
       <Footer />
