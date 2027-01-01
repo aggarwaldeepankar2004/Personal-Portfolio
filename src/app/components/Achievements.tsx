@@ -1,8 +1,32 @@
 import { motion } from "motion/react";
-import { Trophy, Award, Star, Target, Zap, Code2 } from "lucide-react";
+import { Trophy, Award, Star, Target, Zap, Code2, Rocket, Flame, Briefcase } from "lucide-react";
 
 export function Achievements() {
   const achievements = [
+    {
+      icon: <Rocket size={32} />,
+      title: "TokenSentry Live in Production",
+      description:
+        "Built and deployed LLM cost-optimisation middleware with semantic caching and model routing; 120-question evaluation showed 8.2% lower estimated cost overall and 67.9% lower on simple questions.",
+      date: "2026",
+      color: "from-blue-500 to-purple-500",
+    },
+    {
+      icon: <Flame size={32} />,
+      title: "LeetCode Consistency",
+      description:
+        "146 problems solved across Easy, Medium and Hard with an 86-day max streak and 219 active days, practising DSA patterns daily.",
+      date: "2026",
+      color: "from-orange-500 to-red-500",
+    },
+    {
+      icon: <Briefcase size={32} />,
+      title: "Enterprise Delivery at BluEnt",
+      description:
+        "Shipped HRMS and ticketing platforms in production, improved Pulse HRMS load times by ~50%, built RBAC for 7+ roles and worked on an Amazon Bedrock chatbot.",
+      date: "2025–2026",
+      color: "from-green-500 to-teal-500",
+    },
     {
       icon: <Trophy size={32} />,
       title: "National Innovation Recognition",
